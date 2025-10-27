@@ -1,0 +1,100 @@
+/* === Global Styles === */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Header === */
+.site-header {
+  background-color: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 4px solid #357ABD;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #e0e0e0;
+}
+
+/* === Navigation Bar === */
+.navbar {
+  background-color: #333;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.navbar a:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+
+/* === Main Content === */
+.content {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* === Card Sections (Box Model Demonstration) === */
+.card {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: #4a90e2;
+}
+
+/* Highlighted card */
+.highlight {
+  border-color: #4a90e2;
+  background-color: #eaf3fc;
+}
+
+/* === Button Styling === */
+.styled-btn {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.styled-btn:hover {
+  background-color: #357ABD;
+}
+
+/* === Footer === */
+.site-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 40px;
+  border-top: 3px solid #4a90e2;
+}
+
+/* === Demonstrate Box Model Visually === */
+.card, .styled-btn {
+  /* Box Model properties */
+  box-sizing: border-box;
+}
